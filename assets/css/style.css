@@ -1,0 +1,112 @@
+/*modifico a todo los "11" de todo los "ul"*/
+
+
+ul li{
+    list-style-type: none;
+}
+li a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+li a:hover{
+    text-decoration:underline;
+    color: grey;
+}
+
+nav ul{
+    display: flex ;
+    justify-content: space-around;
+    padding: 0; /*propiedad de la CAJA*/
+    border: 10px  red solid;
+    padding: 50px;
+}
+
+main{
+    display:flex;
+    justify-content: space-around;
+}
+
+/* SELECTOR DE ID:*/
+#video_banner{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/*  SELECTOR DE CLASE: utiliza un punto . antes del nombre del selector*/
+.titulo-seccion{
+    color:rgb(28, 0, 0);
+    text-align: center;
+    font-family: "Comic Sans MS";
+    font-size: 20pts;
+    font-weight: 900;
+}
+
+/* LUNES: NO OLVIDAR MODIFICAR EL TAMAÑO DE LA CLASE DE LAS IMAGENS. AGREGAR REDONDIADOS DE BORDES Y SOMBRAS*/
+
+
+
+.div-footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    align-itens: center;
+}
+
+    main div section img{
+        width: 200px;
+        height: auto;
+        border-radius: 50px;
+        box-shadow: 10px 10px 5px  rgb(80, 75, 75); /*desplazamiento horizontal, desp. vertica, espesor de la sombra, color*/
+        margin-top: 40px;
+        }
+
+main div section img:hover{
+    cursor:pointer;
+}
+
+/*ID los llamamos con un numeral
+Clases las llamamos con un punto*/
+#section-redes{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+
+}
+
+
+#section-redes{
+     padding: 20px;
+
+}
+
+#logo{
+    width: 400px; heright: auto;
+}
+
+#derechos{
+    text-align: center;
+}
+
+footer{
+    background-color:rgb(87, 0, 16);
+    color: rgb(241, 241, 241);
+}
+
+
+body{
+    margin:0;
+}
+
+#maid-nosotros{
+    
+    padding: 50px 20px; /*1° valor es arriba-abajo, 2° valor derecha-izquierda*/
+}
+
+
+
+
+
+
